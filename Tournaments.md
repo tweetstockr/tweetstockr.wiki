@@ -1,4 +1,4 @@
-**/tournaments**
+**GET tournaments**
 ----
   Returns a JSON array with all the tournaments.
 

@@ -7,3 +7,5 @@ Tweetstockr
 - [[Tournaments]]
 - [[Stocks]]
 - [[Ranking]]
+- [[Trading]]
+

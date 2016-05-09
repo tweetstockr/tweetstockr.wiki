@@ -28,12 +28,12 @@
       "available":false,
       "processed":true,
       "players":[
-        { "user":{
-          "username":"raphaelgmelo",
-          "name":"Raphael Melo",
-          "tokens":0,
-          "profile_image":"http://pbs.twimg.com/profile_images/1331178133/image.jpg",
-          "profile_image_normal":"http://pbs.twimg.com/profile_images/1331178133/image_normal.jpg"
+        { "user": {
+            "username":"raphaelgmelo",
+            "name":"Raphael Melo",
+            "tokens":0,
+            "profile_image":"http://pbs.twimg.com/profile_images/1331178133/image.jpg",
+            "profile_image_normal":"http://pbs.twimg.com/profile_images/1331178133/image_normal.jpg"
           },
           "points":-2
         }

@@ -5,3 +5,4 @@ Tweetstockr
 
 ###[[API Reference]]
 - [[Tournaments]]
+- [[Stocks]]

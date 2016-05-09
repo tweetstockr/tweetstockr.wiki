@@ -6,3 +6,4 @@ Tweetstockr
 ###[[API Reference]]
 - [[Tournaments]]
 - [[Stocks]]
+- [[Ranking]]

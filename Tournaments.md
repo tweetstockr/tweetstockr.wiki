@@ -14,7 +14,7 @@
 
   * **Code:** 200 <br />
     **Content:** 
-  ```json
+  ```javascript
 [
   {"dateStart":"2016-04-27T03:00:00.000Z",
    "rewards":[{"tokens":100,"place":1},{"tokens":50,"place":2},{"tokens":20,"place":3}],

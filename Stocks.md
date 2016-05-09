@@ -15,32 +15,26 @@
     **Code:** 200 <br />
     **Content:** 
   ```javascript
-  [
-    {
-      "name":"The Great Christmas Tournament",
-      "dateStart":"2015-12-24T00:00:00.000Z",
-      "dateEnd":"2015-12-25T00:00:00.000Z",
-      "available":false,
-      "processed":true,
-      "rewards":[
-        { "tokens":100, "place":1 },
-        { "tokens":50, "place":2 },
-        { "tokens":20, "place":3 }
-      ],
-      "players":[
-        { 
-          "points":3029,
-          "user": {
-            "username":"raphaelgmelo",
-            "name":"Raphael Melo",
-            "tokens":50,
-            "profile_image":"http://pbs.twimg.com/profile_images/1331178133/image.jpg",
-            "profile_image_normal":"http://pbs.twimg.com/profile_images/1331178133/image_normal.jpg"
-          }
-        }
-      ]
-    }
-  ]
+  {
+    "stocks": [
+      { "name":"#MayThe4thBeWithYou",
+        "price":9,
+        "history":[
+          { "price":9, "created_at":"2016-05-07T06:43:55.339Z" },
+          { "price":2,"created_at":"2016-05-07T06:25:54.974Z" },
+          { "price":7,"created_at":"2016-05-07T06:49:55.449Z" },
+          { "price":3,"created_at":"2016-05-07T06:31:55.066Z" },
+          { "price":4,"created_at":"2016-05-07T06:55:55.655Z" },
+          { "price":8,"created_at":"2016-05-07T06:37:55.179Z" },
+          { "price":4,"created_at":"2016-05-07T07:13:56.306Z" },
+          { "price":4,"created_at":"2016-05-07T07:01:55.916Z" },
+          { "price":10,"created_at":"2016-05-07T07:25:56.597Z" },
+          { "price":3,"created_at":"2016-05-07T07:07:56.087Z "}
+        ]
+      },
+      { ... }
+    ]
+  },
   ```
 
 * **Sample Call:**

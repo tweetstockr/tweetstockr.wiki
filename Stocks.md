@@ -1,6 +1,6 @@
 **GET stocks**
 ----
-  Return a JSON with the current Stocks (aka Trending Topcis) and historical data.
+  Return a JSON with the current Stocks (aka Trending Topcis) and historical data. This is updated about once every minute.
 
 * **URL**
 

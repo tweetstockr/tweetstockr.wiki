@@ -1,1 +1,1 @@
-Welcome to the api wiki!
+Tweetstockr is an open source Trending Topics stock market game.

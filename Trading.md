@@ -10,6 +10,10 @@
 
   `POST`
 
+* **Data Params**
+
+  *stock* : String. Stock name. 
+  *amount* : Number. Number of Shares to buy.
 
 **POST sell**
 ----
@@ -22,3 +26,7 @@
 * **Method:**
 
   `POST`
+
+* **Data Params**
+
+  *trade* : Trade ID.
